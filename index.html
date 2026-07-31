@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Armature</title>
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp, etc.) -->
+  <meta property="og:title" content="Armature – The secure backbone to your operations" />
+  <meta property="og:description" content="A metadata‑driven, offline‑first ERP built for environments where security, sovereignty, and resilience are non‑negotiable." />
+  <meta property="og:image" content="https://armature.tn/armature.png" />
+  <meta property="og:image:width" content="993" />
+  <meta property="og:image:height" content="762" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:url" content="https://www.armature.tn" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Armature" />
+  <meta property="og:locale" content="en_US" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Armature – The secure backbone to your operations" />
+  <meta name="twitter:description" content="A metadata‑driven, offline‑first ERP built for environments where security, sovereignty, and resilience are non‑negotiable." />
+  <meta name="twitter:image" content="https://www.armature.tn/armature.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+
+    .armature-logo {
+      max-width: 500px;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <svg class="armature-logo" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <style>
+        .color-dark { fill: #0c2338; }
+        .color-light { fill: none; stroke: #4f84b5; }
+        .color-light-fill { fill: #4f84b5; }
+        .node-fill { fill: #ffffff; stroke: #4f84b5; stroke-width: 4; }
+        .font-logo {
+          font-family: 'Montserrat', 'Segoe UI', 'Arial Black', sans-serif;
+          font-weight: 800;
+          font-size: 78px;
+        }
+        .font-slogan {
+          font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+          font-weight: 600;
+          font-size: 16px;
+          letter-spacing: 5px;
+        }
+      </style>
+    </defs>
+
+    <rect width="100%" height="100%" fill="transparent" />
+
+    <g transform="translate(0, -20)">
+      <!-- Main shape -->
+      <path class="color-dark" d="
+        M 370 80 L 430 80 L 520 240 L 480 240 L 480 280 L 540 280
+        L 600 390 L 490 390 L 450 320 L 415 320 L 415 150 L 385 150
+        L 385 320 L 350 320 L 310 390 L 200 390 L 260 280 L 320 280
+        L 320 240 L 280 240 Z" />
+
+      <!-- Connecting lines -->
+      <path class="color-light" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+            d="M 220 260 L 580 260 M 400 120 L 400 330" />
+
+      <!-- Nodes -->
+      <circle cx="220" cy="260" r="9" class="node-fill" />
+      <circle cx="580" cy="260" r="9" class="node-fill" />
+      <circle cx="400" cy="120" r="9" class="node-fill" />
+      <circle cx="400" cy="330" r="9" class="node-fill" />
+
+      <!-- Title -->
+      <text x="400" y="470" text-anchor="middle" class="color-dark font-logo">Armature</text>
+
+      <!-- Slogan -->
+      <text x="400" y="505" text-anchor="middle" class="color-light-fill font-slogan">
+        The secure backbone to your operations
+      </text>
+
+      <!-- Decorative lines under the slogan -->
+      <line x1="115" y1="500" x2="130" y2="500" class="color-light" stroke-width="1.5" />
+      <line x1="665" y1="500" x2="680" y2="500" class="color-light" stroke-width="1.5" />
+    </g>
+  </svg>
+
+</body>
+</html>
